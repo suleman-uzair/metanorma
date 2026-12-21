@@ -7,7 +7,7 @@ on:
 
 env:
   BEFORE_REF: 47d2b11b7 # metanorma main before the metanorma-document ports of 21 Dec 2026
-  AFTER_REF: fd44bf74a  # metanorma main; fixes.txt adds the open fixes
+  AFTER_REF: d6175e5b3  # metanorma main of 21 Dec 2026 10:54 UTC; fixes.txt adds the open fixes
   BUNDLE_PATH: ${{ github.workspace }}/vendor/bundle
 
 permissions:

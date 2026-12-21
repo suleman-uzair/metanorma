@@ -1,9 +1,10 @@
 # Flavor gems for compiling and for the new engine. The engine is ./engine (the metanorma gem).
 source "https://rubygems.org"
 eval_gemfile File.expand_path("../../../engine/Gemfile", __dir__)
-%w[iso iec itu ogc cc m3aawg plateau ribose un gb bipm ietf ieee iho oiml].each do |flavor|
+%w[iso iec itu ogc cc m3aawg plateau ribose un gb bipm ietf ieee iho oiml pdfa].each do |flavor|
   gem "metanorma-#{flavor}", github: "metanorma/metanorma-#{flavor}", branch: "main"
 end
+# pdfa is its own gem now; the legacy bundles still render it as a ribose taste.
 # cie left metanorma-taste for its own gem.
 gem "metanorma-cie", "0.1.0"
 gem "metanorma-plugin-lutaml", github: "metanorma/metanorma-plugin-lutaml", branch: "main"
