@@ -1,4 +1,4 @@
 # What the "after" side is built from: repository, base commit, then open pull request=head.
 # setup.sh merges each head into its base and stops on a conflict; report.rb prints this list.
 # "-" is AFTER_REF. The flavor gems and plugin-lutaml come from their main branches (their fixes are merged).
-metanorma - 1880=8244b5e0ded7c3620a5db3d26b236bca52ba8851 1881=a2b08c6acc837f6a9d7be5bf82595f2149fe405c
+metanorma - 1895=bf0cbe5d9bcccf606f93227a664c2d2a1464f850
