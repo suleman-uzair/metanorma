@@ -7,4 +7,3 @@ end
 # cie left metanorma-taste for its own gem.
 gem "metanorma-cie", "0.1.0"
 gem "metanorma-plugin-lutaml", github: "metanorma/metanorma-plugin-lutaml", branch: "main"
-gem "sassc-embedded"
